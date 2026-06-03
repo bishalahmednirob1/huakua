@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment variables
+.env.local
+.env*.local
+
+# Firebase service account key (important!)
+serviceAccountKey.json
+
+# logs
+*.log
+.DS_Store
